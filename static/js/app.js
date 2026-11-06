@@ -389,7 +389,11 @@
   }
 
   function joinOnlineHtml(talk) {
-    if (talk.status !== "upcoming" || !talk.teams_url) return "";
+    if (!talk.teams_url) return "";
+    // keep the link through the day after the talk (status flips to "past" on the day itself)
+    const cutoff = new Date(talk.date + "T00:00:00");
+    cutoff.setDate(cutoff.getDate() + 2);
+    if (new Date() >= cutoff) return "";
     const start = (talk.time || "").match(/^\s*(\d{1,2})[:.](\d{2})/);
     let when = "";
     if (start) {

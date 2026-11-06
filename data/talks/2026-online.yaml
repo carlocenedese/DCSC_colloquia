@@ -206,8 +206,8 @@ talks:
   mode: online
   location: Online
   speaker: Michael Muehlebach
-  affiliation_short: MPI-IS
-  affiliation_full: Max Planck Institute for Intelligent Systems — Tuebingen, Germany
+  affiliation_short: WU Vienna
+  affiliation_full: Vienna University of Economics and Business
   role: Professor
   title: On the hardness of learning in dynamical systems
   abstract: 'In my talk I will examine when learning to act in a dynamical system is no harder than supervised
@@ -337,8 +337,8 @@ talks:
   tags: []
   youtube_url: null
   youtube_id: null
-  status: upcoming
-  teams_url: https://teams.microsoft.com/meet/326840692078602?p=w9PdEISIhyIS96AJ5j
+  status: past
+  teams_url: null
   notes: null
   links:
     scholar: https://scholar.google.com/citations?user=Hr-GvgQAAAAJ

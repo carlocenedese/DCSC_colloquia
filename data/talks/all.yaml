@@ -1008,8 +1008,8 @@ talks:
   mode: online
   location: Online
   speaker: Michael Muehlebach
-  affiliation_short: MPI-IS
-  affiliation_full: Max Planck Institute for Intelligent Systems — Tuebingen, Germany
+  affiliation_short: WU Vienna
+  affiliation_full: Vienna University of Economics and Business
   role: Professor
   title: On the hardness of learning in dynamical systems
   abstract: 'In my talk I will examine when learning to act in a dynamical system is no harder than supervised
@@ -1139,8 +1139,8 @@ talks:
   tags: []
   youtube_url: null
   youtube_id: null
-  status: upcoming
-  teams_url: https://teams.microsoft.com/meet/326840692078602?p=w9PdEISIhyIS96AJ5j
+  status: past
+  teams_url: null
   notes: null
   links:
     scholar: https://scholar.google.com/citations?user=Hr-GvgQAAAAJ
@@ -2043,8 +2043,17 @@ talks:
   affiliation_short: TU Delft
   affiliation_full: TU Delft — Delft Center for Systems and Control (DCSC)
   role: Professor
-  title: TBD
-  abstract: TBD
+  title: The Case for Control in Economics
+  abstract: "Recent advances in LTI modeling of economic systems have created a significant opportunity\
+    \ to apply control theory to policy-setting and trading-strategy development.\n\nIn this talk, I will\
+    \ demonstrate this for the following types of systems:\n\n  *   SISO:  Governmental tax and subsidy\
+    \ policies in the housing market\n  *   MIMO: The ECB's maintenance of price stability in the Eurozone\n\
+    \  *   Econo-Mechatronic:  Capacity sizing and energy trading for businesses in the energy markets\n\
+    \nI will present results live, using our new online software platform powered by the SPICE circuit\
+    \ simulator.\n\nThe emphasis will be on classical control, where we can exploit the economic interpretation\
+    \ of the s-domain in terms of market cycles and equilibrium adjustment rates for the respective imaginary\
+    \ and real parts of the complex frequency.   I will make the argument that robust control techniques,\
+    \ in particular, are uniquely suited to economic and financial purposes."
   bio: TBD
   tags: []
   youtube_url: null
@@ -2067,10 +2076,35 @@ talks:
   affiliation_short: TU Wien
   affiliation_full: TU Wien — Vienna University of Technology
   role: Professor
-  title: TBD
-  abstract: TBD
-  bio: TBD
-  tags: []
+  title: 'From Explaining to Improving: Rule-Based Surrogates for Deep Reinforcement Learning Policies'
+  abstract: "Deep reinforcement learning produces powerful control policies, but their opacity makes them\
+    \ hard to understand, \nverify, and trust in safety-critical settings. This talk argues that interpretable\
+    \ rules extracted from a trained policy are \nmore than explanations: they are tools for testing and\
+    \ improving it.\nThe first part presents LEGIBLE, which mines rules from a deep RL policy, generalizes\
+    \ them using domain knowledge \nexpressed as metamorphic relations borrowed from software testing,\
+    \ and enforces the generalized rules during execution. \nGeneralizations that increase reward expose\
+    \ weaknesses where the policy failed to learn a general principle, such as a symmetry of the environment.\n\
+    The second part presents ORCAID, which extends this idea to continuous action spaces. It learns oblique\
+    \ decision trees \nwith local linear models and merges adjacent regions into a concise set of rules.\
+    \ Across nine control tasks, the resulting surrogates \nare smaller than those of established baselines\
+    \ while preserving fidelity and task performance, and their mirrored rules reveal \nand repair weaknesses\
+    \ in the original policies."
+  bio: "Ezio Bartocci is a Full Professor at TU Wien, where he leads the Trustworthy Cyber-Physical Systems\
+    \ (TrustCPS) Research Group and, since 2026, heads the Cyber-Physical Systems Research Unit. \nHis\
+    \ work lies at the intersection of formal methods, quantitative reasoning, and AI-driven cyber-physical\
+    \ systems, and seeks to reconcile learning, autonomy, and uncertainty with formal guarantees, \nenabling\
+    \ systems that are not only intelligent but also provably safe, energy-aware, and sustainable. His\
+    \ research, supported by numerous EU, FWF, FFG, WWTF, and industry-funded projects, spans \nruntime\
+    \ monitoring, quantitative verification, probabilistic programming, reinforcement learning with normative\
+    \ guarantees, and explainable AI.\nHe joined TU Wien in 2012, after a postdoctoral position at Stony\
+    \ Brook University working on computational models of cardiac dynamics, and was promoted to Full Professor\
+    \ in 2020. \nHe is Chair of the Doctoral College on Trustworthy Autonomous Cyber-Physical Systems,\
+    \ Vice-Chair of the Marie Skłodowska-Curie COFUND doctoral programme LogiCS@TU Wien, and \nResearch\
+    \ Focus Coordinator for Computer Engineering at TU Wien. His distinctions include Best Paper Awards\
+    \ at EMSOFT 2025, QEST 2022, and RV 2011, the Radhia Cousot Young \nResearcher Award 2022, and the\
+    \ EASST Best Software Science Award at ETAPS 2022."
+  tags:
+  - Control and Learning
   youtube_url: null
   youtube_id: null
   status: upcoming
@@ -2091,10 +2125,31 @@ talks:
   affiliation_short: TU/e
   affiliation_full: Eindhoven University of Technology
   role: Asst. Prof.
-  title: TBD
-  abstract: TBD
-  bio: TBD
-  tags: []
+  title: 'The Limits of Smart Sampling: Performance Benefits in LQG and ℓ₂-Gain Event-Triggered Control'
+  abstract: 'In event-triggered control, the sampling times, when sensors are read and control inputs
+    updated, are chosen based on state or output information, rather than fixed in advance. This has the
+    potential to improve on standard digital control, where the sampling period is constant. This talk
+    asks whether that potential is realized for two classical problems: the Linear Quadratic Gaussian
+    (LQG) problem and the ℓ₂-gain problem. Under periodic sampling, these correspond respectively to the
+    H2 and H∞ design frameworks, for which the optimal control policies and achievable performance are
+    well understood. We show that in the LQG setting, event-triggered policies can be designed that strictly
+    outperform the best periodic design, and we quantify this performance gain. Perhaps surprisingly,
+    the same is not true for the ℓ₂-gain problem: event-triggered controllers can match the optimal ℓ₂-gain
+    achieved by periodic control, but, under mild assumptions, cannot improve on it. The results are illustrated
+    with numerical examples.'
+  bio: Duarte Antunes is an Associate Professor in the Control Systems Technology group at the Department
+    of Mechanical Engineering, Eindhoven University of Technology (TU/e), where he has been on the faculty
+    since 2013. He received his PhD from Instituto Superior Técnico (IST), Lisbon, in 2011 (cum laude),
+    and held postdoctoral and visiting positions at TU/e and the University of California, Santa Barbara.
+    His research addresses stochastic and optimal control, event-triggered and networked control, and
+    reinforcement learning under partial information, with applications to robots for precision agriculture,
+    aerial inspection, and self-calibrating instruments and engines. He takes part in several national
+    and European research grants, he is an Associate Editor for IEEE Transactions on Automatic Control
+    and has received multiple best-paper awards, including the 2019 IEEE Control Systems Letters Outstanding
+    Paper Award.
+  tags:
+  - Optimization
+  - Systems and Signal Analysis
   youtube_url: null
   youtube_id: null
   status: upcoming

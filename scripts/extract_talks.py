@@ -15,7 +15,7 @@ disk, so partial --sheets runs never drop other years' talks from the site.
 import argparse
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import openpyxl
@@ -254,7 +254,7 @@ def parse_sheet(ws, mode):
             "youtube_url": yt_url,
             "youtube_id": youtube_id(yt_url),
             "status": "past" if talk_date <= date.today() else "upcoming",
-            "teams_url": teams_url(record.get("teams_raw")) if talk_date > date.today() else None,
+            "teams_url": teams_url(record.get("teams_raw")) if talk_date >= date.today() - timedelta(days=1) else None,
             "notes": clean(record.get("notes")),
             "links": {"scholar": "TBD", "homepage": "", "verified": False},
             "slides_url": find_slides(talk_id),
