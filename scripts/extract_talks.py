@@ -82,7 +82,12 @@ AFFILIATION_MAP = {
     "Cornell University, School of Civil and Environmental Engineering, Information and Decision Science Laboratory": (
         "Cornell", "Cornell University — School of Civil and Environmental Engineering, Information and Decision Science Laboratory",
     ),
-    "Vienna University of Economics and Business": ("WU Vienna", "Vienna University of Economics and Business"),
+    # shortcut: only Muehlebach uses this string and he holds both affiliations (Carlo, 2026-12-08);
+    # if another WU Vienna speaker appears, give Muehlebach his own xlsx string instead.
+    "Vienna University of Economics and Business": (
+        "WU Vienna & MPI-IS",
+        "Vienna University of Economics and Business & Max Planck Institute for Intelligent Systems, Tuebingen",
+    ),
     "Southern Methodist University": ("SMU", "Southern Methodist University"),
     "TU Wien": ("TU Wien", "TU Wien — Vienna University of Technology"),
     "TUD (Chemical engineering)": ("TU Delft", "TU Delft — Department of Chemical Engineering"),
@@ -212,7 +217,7 @@ def find_avatar(speaker):
     return ""
 
 
-def parse_sheet(ws, mode):
+def parse_sheet(ws, mode, year=None):
     talks = []
     seen_ids = set()
     for row in ws.iter_rows(min_row=4, values_only=True):
@@ -224,6 +229,10 @@ def parse_sheet(ws, mode):
             continue  # date-only placeholder: blank/skipped week, not a real slot
 
         talk_date = record["date"].date() if hasattr(record["date"], "date") else record["date"]
+        if year and talk_date.year != year:
+            # e.g. the 2027-online tab starts with copied 2026 rows; they belong to their own year's tab.
+            print(f"skip: {ws.title} row dated {talk_date} is not in {year}", file=sys.stderr)
+            continue
         raw_tags = [t.strip() for t in re.split(r"[,;]", record.get("tags_raw") or "") if t.strip()]
         tags = canonicalize_tags(raw_tags)
         yt_url = clean(record.get("youtube_url"))
@@ -289,7 +298,7 @@ def main():
             print(f"skip: sheet '{sheet_name}' not found", file=sys.stderr)
             continue
         mode = "online" if "online" in sheet_name else "in-person"
-        talks = parse_sheet(wb[sheet_name], mode)
+        talks = parse_sheet(wb[sheet_name], mode, int(sheet_name[:4]) if SHEET_NAME_RE.match(sheet_name) else None)
         out_path = OUTPUT_DIR / f"{sheet_name}.yaml"
 
         existing = {}
