@@ -1,4 +1,4 @@
-baseURL = 'https://dcsc-colloquia.tudelft.nl/'
+baseURL = 'https://carlocenedese.github.io/DCSC_colloquia/'
 languageCode = 'en-us'
 title = 'DCSC Colloquia'
 enableRobotsTXT = true

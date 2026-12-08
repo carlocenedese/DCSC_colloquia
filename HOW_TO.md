@@ -18,7 +18,7 @@ data/talks/*.yaml  (one file per xlsx sheet + all.yaml combined)
 published website
 ```
 
-- **Source of truth for talk data** = the xlsx in `01.Colloquia organization/` (private, gitignored).
+- **Source of truth for talk data** = the master xlsx, kept outside this repo: `../../01. Lunch colloquium/01.Organization/Lunch colloquia version_v1_offline.xlsx`. The script reads a working copy of it in `01.Colloquia organization/Lunch colloquia version_v1.xlsx` (private, gitignored). Copy the master over the working copy before every sync; never write to the master from a script (openpyxl drops cached formula values).
 - **What the site actually reads** = `data/talks/all.yaml`.
 - **Publishing** = `git push` to `main`. GitHub Actions builds and deploys automatically. No manual build step.
 - Speaker photos: `static/avatars/<speaker-name-slug>.jpg` (also `.jpeg/.png/.webp`).
@@ -36,7 +36,11 @@ published website
 
 ### ✋ Manually
 
-1. Add the talk as a new row in the xlsx (`01.Colloquia organization/Lunch colloquia version_v1.xlsx`), in the sheet for its year (`2026` for in-person, `2026-online` for online). Fill the columns like the existing rows. Only **date + speaker** are strictly required — everything else can stay empty and shows as "coming soon".
+1. Add the talk as a new row in the master xlsx, then copy it over the working copy:
+   ```bash
+   cp "../../01. Lunch colloquium/01.Organization/Lunch colloquia version_v1_offline.xlsx" "01.Colloquia organization/Lunch colloquia version_v1.xlsx"
+   ```
+   The row goes in the sheet for its year (`2026` for in-person, `2026-online` for online). Fill the columns like the existing rows. Only **date + speaker** are strictly required — everything else can stay empty and shows as "coming soon".
 2. In a terminal in this folder:
    ```bash
    python3 scripts/extract_talks.py
@@ -45,7 +49,7 @@ published website
 4. Preview locally (optional): `hugo server -D`, open http://localhost:1313/
 5. Publish:
    ```bash
-   git add data/ static/
+   git add data/ static/ scripts/
    git commit -m "data: add talk <speaker> <date>"
    git push
    ```
@@ -55,7 +59,7 @@ published website
 
 ## Add a new **year** (e.g. the 2027 season)
 
-Nothing to configure. Create a sheet named `2027` (and/or `2027-online`) in the xlsx, add rows, rerun the pipeline. Sheets named `YYYY` or `YYYY-online` are discovered automatically.
+Nothing to configure. Create a sheet named `2027` (and/or `2027-online`) in the xlsx, add rows, rerun the pipeline. Sheets named `YYYY` or `YYYY-online` are discovered automatically. Rows dated outside the sheet's year (e.g. 2026 rows copied into a new `2027-online` tab) are skipped with a `skip:` line, so copying an old tab as a template is safe.
 
 ---
 
@@ -65,7 +69,7 @@ Nothing to configure. Create a sheet named `2027` (and/or `2027-online`) in the 
 2. Rerun `python3 scripts/extract_talks.py` (it links the photo into the yaml).
 3. Commit + push.
 
-Talks without a photo show a generic placeholder automatically.
+Talks without a photo show the TU Delft flame logo (`static/images/avatars-generic/`) automatically.
 
 ## Add slides to a talk
 
@@ -73,9 +77,13 @@ Talks without a photo show a generic placeholder automatically.
 2. Save the file as `static/slides/<talk-id>.pdf`.
 3. Rerun the pipeline, commit, push. The "Slides" download chip appears on that card automatically.
 
+## Online talks: the "Join online" link
+
+Paste the full Microsoft Teams invite into the "Teams Link" column of the `YYYY-online` sheet and rerun the pipeline. Only the `https://teams.microsoft.com/...` URL is kept (never the passcode: the URL already admits people). The site shows **Join online (HH:MM CET/CEST)** on the card, in list view and in the detail view, until the end of the day after the talk; it hides itself without a redeploy.
+
 ## Add a recording (YouTube link)
 
-Paste the YouTube URL into the video/link column of the talk's row in the xlsx, rerun the pipeline, commit, push. The player embeds automatically in the talk's detail view.
+Paste the YouTube URL into the "YT Link" column of the talk's row in the xlsx, rerun the pipeline, commit, push. The player embeds automatically in the talk's detail view.
 
 ---
 
@@ -136,16 +144,18 @@ Open http://localhost:1313/ — live-reloads as you edit. Ctrl-C to stop.
 
 ### How do I publish changes?
 ```bash
-git add -A
-git commit -m "describe the change"
+git add data scripts static layouts   # never -A
+git commit -m "content: describe the change"   # prefixes: content:, feat:, fix:, refactor:, chore:
 git push
 ```
 GitHub Actions builds and deploys automatically (~1 min). Check the Actions tab on GitHub if the site didn't update.
 
 ### What must never be committed?
 - `01.Colloquia organization/` (the private xlsx) — gitignored.
-- `website_asset/` (raw design exports, unlicensed placeholder images) — gitignored, and deliberately kept **outside** `static/` so Hugo can never publish it.
-Both are already covered by `.gitignore`; just don't force-add them.
+- `website_asset/` (raw design exports, per-talk staging folders, and speaker contact data such as `past_speakers_emails.txt`) — gitignored, and deliberately kept **outside** `static/` so Hugo can never publish it.
+- Teams passcodes and private email addresses. **This repo is public.**
+
+The first two are covered by `.gitignore`; just don't force-add them.
 
 ### 🤖 Useful Claude Code prompts
 - *"Rerun the talk extraction pipeline and fix any mapping warnings it prints."*
