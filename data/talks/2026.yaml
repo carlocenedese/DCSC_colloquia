@@ -443,8 +443,8 @@ talks:
   - Control and Learning
   - Modeling and System Identification
   - Systems and Signal Analysis
-  youtube_url: null
-  youtube_id: null
+  youtube_url: https://youtu.be/5-p-BWL3N0k
+  youtube_id: 5-p-BWL3N0k
   status: past
   teams_url: null
   notes: null
@@ -628,8 +628,8 @@ talks:
   tags:
   - Control and Learning
   - Optimization
-  youtube_url: null
-  youtube_id: null
+  youtube_url: https://youtu.be/kPdZFmdfe0Q
+  youtube_id: kPdZFmdfe0Q
   status: past
   teams_url: null
   notes: null
