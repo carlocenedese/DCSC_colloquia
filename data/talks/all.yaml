@@ -1158,10 +1158,32 @@ talks:
   affiliation_short: Cornell
   affiliation_full: Cornell University — Sibley School of Mechanical and Aerospace Engineering
   role: Asst. Prof.
-  title: TBD
-  abstract: TBD
-  bio: TBD
-  tags: []
+  title: Design and control of bifurcation-guided decisions in individuals and collectives
+  abstract: Fast and flexible decision-making is essential for autonomous systems operating in uncertain
+    and dynamically changing environments. A key design challenge in such systems is to enable them to
+    break deadlock, i.e. to escape from neutral, indecisive states when it is urgent to do so, without
+    sacrificing sensitivity to weak but meaningful cues or robustness of the final decision state to perturbation.
+    This talk presents a framework for bifurcation-guided control of decision-making on discrete sets
+    of options in individuals and collectives, inspired by symmetry-breaking mechanisms ubiquitous across
+    natural systems from house hunting honeybees to neural decision circuits. I will discuss how the interplay
+    of attention, feedback, and network structure organizes decision-making through indecision-breaking
+    bifurcations, allowing autonomous systems to modulate speed, sensitivity, and stability of their decision
+    dynamics. I will then present several illustrative applications of this framework in embodied autonomy.
+  bio: Anastasia Bizyaeva is an assistant professor in the Sibley School of Mechanical and Aerospace Engineering
+    at Cornell University, where she leads the Control and Computation for Complex Systems Group. Her
+    research explores mathematical connections between flexible behavior in biological, social, and cognitive
+    systems, and the design of autonomous and artificially intelligent behaviors in engineered teams.
+    She is a member of several graduate fields at Cornell, including Mechanical Engineering, Robotics,
+    Theoretical and Applied Mechanics, and the Center for Applied Mathematics. Prior to joining Cornell
+    she was a Postdoctoral Scholar with the NSF AI Institute in Dynamic Systems at the University of Washington.
+    She received her Ph.D. in Mechanical and Aerospace Engineering from Princeton University in 2022 and
+    her B.A. in physics with a minor in mechanical engineering from the University of California, Berkeley
+    from 2016. Her work has received several recognitions, including the 2025 George S. Axelby Outstanding
+    Paper Award from IEEE Control Systems Society, the Princeton School of Engineering and Applied Science
+    Award for Excellence, and the National Science Foundation Graduate Research Fellowship Award.
+  tags:
+  - Control and Learning
+  - Systems and Signal Analysis
   youtube_url: null
   youtube_id: null
   status: past
