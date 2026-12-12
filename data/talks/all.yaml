@@ -1457,7 +1457,10 @@ talks:
     \ a live demonstration of our context-aware LiDAR and radar-based simulations, I will show how our\
     \ methods extend perception in critical directions and achieve a higher dynamic range than conventional\
     \ systems."
-  bio: TBD
+  bio: My research focuses on robust signal processing and data-driven optimization for communication
+    and sensing systems. Through the development of advanced signal processing techniques and optimization
+    methods, I strive to push the boundaries of these systems, enhancing their efficiency and reliability
+    in dynamic environments.
   tags:
   - Systems and Signal Analysis
   youtube_url: null
