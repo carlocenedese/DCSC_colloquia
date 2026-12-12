@@ -951,7 +951,7 @@ talks:
   speaker: Duarte Guerreiro Tomé Antunes
   affiliation_short: TU/e
   affiliation_full: Eindhoven University of Technology
-  role: Asst. Prof.
+  role: Associate Prof.
   title: 'The Limits of Smart Sampling: Performance Benefits in LQG and ℓ₂-Gain Event-Triggered Control'
   abstract: 'In event-triggered control, the sampling times, when sensors are read and control inputs
     updated, are chosen based on state or output information, rather than fixed in advance. This has the
