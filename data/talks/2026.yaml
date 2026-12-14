@@ -1000,9 +1000,15 @@ talks:
   affiliation_short: TU Delft
   affiliation_full: TU Delft — Delft Center for Systems and Control (DCSC)
   role: PhD
-  title: TBD
+  title: 'Learning in Inverse Games: Tractable Training with Probabilistic Guarantees'
   abstract: TBD
-  bio: TBD
+  bio: Arghya Mallick received the B.Tech. degree from Jalpaiguri Government Engineering College, Jalpaiguri,
+    West Bengal, India, in 2019, and the M.S. degree from IIT Kharagpur, Kharagpur, West Bengal, in 2023,
+    both in electrical engineering. He is currently pursuing the Ph.D. degree in systems and control with
+    Delft University of Technology, Delft, The Netherlands. His research interests include sequential
+    decision-making under dynamic and uncertain environments with applications to smart grids and electric
+    vehicles. Mr. Mallick was a recipient of the Grid-India Power System Award 2024 in the master’s thesis
+    category.
   tags: []
   youtube_url: null
   youtube_id: null
