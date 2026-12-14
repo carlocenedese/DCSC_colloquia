@@ -336,8 +336,8 @@ talks:
     include: data-driven decision-making, stochastic control, inductive methods, and the fundamentals
     of probability theory.'
   tags: []
-  youtube_url: null
-  youtube_id: null
+  youtube_url: https://youtu.be/xypTbKVWxwI
+  youtube_id: xypTbKVWxwI
   status: past
   teams_url: null
   notes: null
