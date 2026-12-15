@@ -1184,8 +1184,8 @@ talks:
   tags:
   - Control and Learning
   - Systems and Signal Analysis
-  youtube_url: null
-  youtube_id: null
+  youtube_url: https://youtu.be/TIK3HL3IVPY
+  youtube_id: TIK3HL3IVPY
   status: past
   teams_url: null
   notes: null
@@ -2068,7 +2068,7 @@ talks:
   speaker: Max Mendel
   affiliation_short: TU Delft
   affiliation_full: TU Delft — Delft Center for Systems and Control (DCSC)
-  role: Professor
+  role: Associate Prof.
   title: The Case for Control in Economics
   abstract: "Recent advances in LTI modeling of economic systems have created a significant opportunity\
     \ to apply control theory to policy-setting and trading-strategy development.\n\nIn this talk, I will\
@@ -2080,10 +2080,21 @@ talks:
     \ of the s-domain in terms of market cycles and equilibrium adjustment rates for the respective imaginary\
     \ and real parts of the complex frequency.   I will make the argument that robust control techniques,\
     \ in particular, are uniquely suited to economic and financial purposes."
-  bio: TBD
-  tags: []
-  youtube_url: null
-  youtube_id: null
+  bio: 'Max Mendel is an Associate Professor at the Delft Center for Systems and Control (DCSC), TU Delft,
+    and the founder and head of the Economic Engineering Group at DCSC. The group''s vision is to put
+    economics and finance into systems and control, by extending the familiar method of analogs to economics
+    and finance.
+
+
+    Max received a master''s degree from TU Delft and a PhD in Mechanical Engineering from the Massachusetts
+    Institute of Technology (MIT), and then joined the faculty of the Department of Industrial Engineering
+    at the University of California, Berkeley. Max later traded securities in the asset management industry,
+    before returning to academia to combine systems and control theory with that practical experience
+    in the financial industry.'
+  tags:
+  - Modeling and System Identification
+  youtube_url: https://youtu.be/jDD2CUtLVSY
+  youtube_id: jDD2CUtLVSY
   status: past
   teams_url: null
   notes: null
@@ -2131,8 +2142,8 @@ talks:
     \ EASST Best Software Science Award at ETAPS 2022."
   tags:
   - Control and Learning
-  youtube_url: null
-  youtube_id: null
+  youtube_url: https://youtu.be/U8s2MtQmtxQ
+  youtube_id: U8s2MtQmtxQ
   status: past
   teams_url: null
   notes: null
@@ -2176,8 +2187,8 @@ talks:
   tags:
   - Optimization
   - Systems and Signal Analysis
-  youtube_url: null
-  youtube_id: null
+  youtube_url: https://youtu.be/dEVeZvLNidE
+  youtube_id: dEVeZvLNidE
   status: past
   teams_url: null
   notes: null
